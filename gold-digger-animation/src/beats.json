@@ -1,0 +1,41 @@
+{
+  "title": "The Gold Digger",
+  "slug": "the-gold-digger",
+  "duration": 90,
+  "fps": 30,
+  "lines": [
+    {"id": "vo1", "who": "N", "t": 4.4},
+    {"id": "v1", "who": "V", "t": 21.3},
+    {"id": "v2", "who": "V", "t": 27.2},
+    {"id": "a1", "who": "A", "t": 30.5},
+    {"id": "v3", "who": "V", "t": 32.9},
+    {"id": "v4", "who": "V", "t": 37.5},
+    {"id": "a2", "who": "A", "t": 40.9},
+    {"id": "v5", "who": "V", "t": 44.1},
+    {"id": "a3", "who": "A", "t": 46.0},
+    {"id": "a4", "who": "A", "t": 52.6},
+    {"id": "a5", "who": "A", "t": 56.3},
+    {"id": "a6", "who": "A", "t": 58.2},
+    {"id": "v6", "who": "V", "t": 65.7},
+    {"id": "l1", "who": "L", "t": 70.0},
+    {"id": "vo2", "who": "N", "t": 83.3}
+  ],
+  "cues": {
+    "interior": 4.5,
+    "walkIn0": 4.9, "walkIn1": 11.6,
+    "count1": 14.5, "count2": 16.6, "count3": 18.6, "lock": 19.9,
+    "whip1": 16.0, "whip2": 18.0,
+    "approach0": 24.0, "approach1": 27.0,
+    "musicStop": 43.0, "snap": 43.2,
+    "pour0": 47.8, "pour1": 49.8,
+    "lenaIn0": 50.0, "lenaIn1": 53.3,
+    "icon1": 54.1, "icon2": 56.7, "icon3": 60.0, "combine": 61.3, "billion": 62.0,
+    "orbit0": 64.4, "orbit1": 65.6, "relock": 65.1,
+    "wah": 73.3, "lenaOut0": 73.5, "lenaOut1": 77.5,
+    "dim": 77.2,
+    "type0": 80.2, "type1": 82.0,
+    "sparkle": 82.7,
+    "pull": 83.5,
+    "particles": 85.3, "titleHit": 87.6, "tagline": 88.3
+  }
+}
